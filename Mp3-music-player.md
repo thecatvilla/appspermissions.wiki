@@ -6,4 +6,5 @@ This permission is Used to save the music after editing the song information.
 
 This permission is in order to scans the local music, and monitor the status of the mobile phone, when phone call coming, the music plyer will stop play songs.
 
-**I promise all user-permissions to use is only for the app's functional features. They won’t be used for any illegal purpose.**
+**Privacy Terms**
+I promise all user-permissions to use is only for the app's functional features. They won’t be used for any illegal purpose.
