@@ -1,4 +1,5 @@
 **android.permission.CAMERA**
+
 This permission is allow app open the camera of the phone, and use the camera to scan the Qr code and barcode.
 
 **android.permission.READ_CONTACTS**
