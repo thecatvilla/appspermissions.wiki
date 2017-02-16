@@ -1,10 +1,10 @@
 **android.permission.RECORD_AUDIO**
 
-This permission is Used to save the music after editing the song information.
+Mp3 Music Player use RECORD_AUDIO feature to change Sound Effect feature when open the equalizer.
 
 **android.permission.READ_PHONE_STATE**
 
-This permission is in order to scans the local music, and monitor the status of the mobile phone, when phone call coming, the music plyer will stop play songs.
+This permission is in order to scans the local music, and monitor the status of the mobile phone, when phone call coming, the music plyer will stop play songs, and don't collect any infomation from user.
 
 **Privacy Terms**
 
