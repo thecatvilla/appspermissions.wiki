@@ -1,11 +1,37 @@
-**android.permission.RECORD_AUDIO**
+**Privacy Policy**
 
-This permission is Used to save the music after editing the song information.
+Your privacy is important to Our App Service. Our Privacy Policy covers how we collect, use, disclose, transfer, and store your information. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
-**android.permission.READ_PHONE_STATE**
+**Collection and Use of Non-Personal Information**
 
-This permission is in order to scans the local music, and monitor the status of the mobile phone, when phone call coming, the music plyer will stop play songs.
+We may collect non-personal information, such as data that does not allow direct association with any specific individual. Non-personal data is collected, used, transferred, and disclosed for a number of purposes. These purposes include the use of cookies and other technologies that give us a better understanding of our users' needs. We use information collected from cookies to improve users' experience and the overall quality of our services.
 
-**Privacy Terms**
+**Collection and Use of Personal Information**
 
-I promise all user-permissions to use is only for the app's functional features. They won’t be used for any illegal purpose.
+No personal information will be collected when you are using this app.
+
+When you use our email support services, we collect your correspondence in order to build up a public knowledge base, which will be available to all users of the site. Your correspondence will most likely not be used verbatim, but paraphrased in an FAQ format. We use the information collected through this app product: (I) to communicate with you; (II) to process your requests and transactions; (III) to improve the app; (IV) to customize the services and/or products we provide to you; (V) to assist with our product and service development; (VI) to perform marketing analysis; and (VII) for other purposes related to our business.
+
+**Transparency and Choice**
+
+You can also control which social websites you wish to share or upload.
+
+**Third party accounts**
+
+Our App Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
+
+**Enforcement**
+
+We regularly review our own compliance with our Privacy Policy. If you submit a formal written complaint, we will contact you and try our best to resolve the issue.
+
+**Changes**
+
+Our Privacy Policy may change occasionally. We will not reduce your rights under this Privacy Policy without providing explicit, advance notice. We will post any privacy policy changes on this page and, in the event of significant changes, we will provide a more prominent notice (such as an email notification).
+
+**About our permissions**
+
+Music Player Mp3 asks for permission to use RECORD_AUDIO feature to change Sound Effect feature when open the equalizer. And the READ_PHONE_STATE feature is in order to scans the local music, and monitor the status of the mobile phone, when phone call coming, the music plyer will stop play songs.
+
+**Contact Us**
+
+If you have any questions regarding privacy while using the Apps, please contact us via email at Villathecat2013@gmail.com.
